@@ -1,0 +1,34 @@
+# Node
+node_modules/
+npm-debug.log*
+package-lock.json
+# Playwright test artifacts
+playwright-report/
+test-results/
+.trace/
+# Logs
+logs
+*.log
+
+# Env
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Others
+.cache/
+.idea/
+
+# OneDrive temp
+~$*
